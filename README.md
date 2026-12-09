@@ -1,14 +1,14 @@
 # Hi there, I'm Asin Dinesh! 👋
 
-### 💻 Computer Science Student | Full-Stack Developer | AI & Data Science Enthusiast
+### 💻 Computer Science Student | Full-Stack Developer | AI & Data Science Enthusiast | Data Analyst
 
-Welcome to my GitHub profile! I'm passionate about building practical applications, exploring new technologies, and solving real-world problems through software development.
+Welcome to my GitHub profile! I'm passionate about building practical applications, exploring new technologies and solving real-world problems through software development.
 
 - 🎓 Interested in Computer Science, AI & Data Science.
 - 💻 Building full-stack web applications.
 - 🚀 Learning and exploring new technologies.
 - 📊 Interested in Data Analytics and problem-solving.
-- 🤝 Open to internships, collaborations, and exciting projects.
+- 🤝 Open to internships, collaborations and exciting projects.
 
 ---
 
@@ -17,17 +17,19 @@ Welcome to my GitHub profile! I'm passionate about building practical applicatio
 **Languages**
 - Python
 - JavaScript
-- HTML5
-- CSS3
+- HTML
+- CSS
 
 **Frameworks & Technologies**
 - React.js
 - Flask
 - SQLite
+- FastAPI
 - REST APIs
+- SpringBoot
 
 **Tools**
-- Git & GitHub
+- GitHub
 - VS Code
 - Jupyter Notebook
 
@@ -35,7 +37,22 @@ Welcome to my GitHub profile! I'm passionate about building practical applicatio
 
 ### 🚀 Featured Projects
 
-#### 1. QuickNotes
+#### 1. DocuMind AI – RAG Document Chatbot
+
+An AI-powered document chatbot that allows users to upload PDF, TXT, and CSV files and ask questions about their contents.
+
+Supports PDF, TXT, and CSV document uploads.
+
+Extracts and processes document content using text chunking.
+
+Uses semantic search to retrieve relevant information.
+
+Generates answers using locally running Llama 3.2 through Ollama.
+
+Provides source citations with filenames, page/row numbers, and relevant chunks.
+
+Built using React.js, Python Flask, LangChain, ChromaDB, and Ollama.
+#### 2. QuickNotes
 A full-stack note-taking application built using React, Flask, and SQLite.
 
 - Create, manage, and organize notes.
@@ -43,13 +60,13 @@ A full-stack note-taking application built using React, Flask, and SQLite.
 - Flask REST API backend.
 - SQLite database integration.
 
-#### 2. UserProfileCardGenerator
+#### 3. UserProfileCardGenerator
 A full-stack application built using React.js and Python Flask to generate user profile cards.
 
-#### 3. Nova Cafe
+#### 4. Nova Cafe
 A premium, responsive café website built using HTML, CSS, and JavaScript.
 
-#### 4. OBISIP Data Analytics
+#### 5. OBISIP Data Analytics
 A data analytics project developed using Jupyter Notebook.
 
 ---
@@ -65,8 +82,8 @@ A data analytics project developed using Jupyter Notebook.
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/asindinesh
-- LinkedIn: Add your LinkedIn profile URL here
-- Email: Add your professional email here
+- LinkedIn: www.linkedin.com/in/asin-dinesh-b50a1a32a
+- Email: asindinesh2006@gmail.com
 
 ---
 
